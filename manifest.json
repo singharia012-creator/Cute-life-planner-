@@ -1,0 +1,10 @@
+{
+  "name": "Dreamy Plum 2027 \u00b7 My Little Universe",
+  "short_name": "Dreamy Plum",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8f2f8",
+  "theme_color": "#25152f",
+  "description": "A private, phone-first personal planner.",
+  "icons": []
+}
